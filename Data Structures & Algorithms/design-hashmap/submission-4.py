@@ -1,0 +1,25 @@
+class MyHashMap:
+
+    def __init__(self):
+        self.data = [-1] * 1000001
+
+    def put(self, key: int, value: int) -> None:
+        #if key not in self.data:
+            self.data[key]=value
+
+    def get(self, key: int) -> int:
+        #if key in self.data:
+            return self.data[key]
+        #return -1
+        
+
+    def remove(self, key: int) -> None:
+        #if key in self.data:
+             self.data[key]=-1
+
+
+# Your MyHashMap object will be instantiated and called as such:
+# obj = MyHashMap()
+# obj.put(key,value)
+# param_2 = obj.get(key)
+# obj.remove(key)
